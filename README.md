@@ -1,4 +1,4 @@
-![Yuk! — notes on the things I love](assets/profile-header.svg)
+![Yuk! — travel and everyday notes](assets/profile-header-cool.svg)
 
 > Simulation × Experiment × Data
 
@@ -18,10 +18,6 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-75C9C1?style=flat-square&logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink-78BFC7?style=flat-square&logoColor=white)
 ![Fortran](https://img.shields.io/badge/Fortran-6DB6A8?style=flat-square&logo=fortran&logoColor=white)
-
-## 📚 勉強記録
-
-学んだことや、気になったことを少しずつ記録していきます。
 
 ## 📷 写真・旅行の記録
 
