@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Yuk! — travel and everyday notes</title>
+<desc id="desc">A cool green and blue editorial header with a fine landscape line.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#184e47"/><stop offset=".52" stop-color="#257f70"/><stop offset="1" stop-color="#6ea9b0"/></linearGradient></defs>
+<rect width="1200" height="260" fill="url(#bg)"/>
+<path d="M0 214 C190 170 285 231 460 200 S780 145 1200 190 V260 H0Z" fill="#102f35" opacity=".19"/>
+<path d="M0 219 C180 176 293 231 462 202 S790 146 1200 190" fill="none" stroke="#b9e4d7" stroke-opacity=".43" stroke-width="1"/>
+<path d="M745 82 H1126 M745 94 H1040" stroke="#d4efea" stroke-opacity=".26" stroke-width="1"/>
+<circle cx="1092" cy="172" r="48" fill="none" stroke="#d9f2eb" stroke-opacity=".34"/>
+<path d="M1092 111v122 M1031 172h122" stroke="#d9f2eb" stroke-opacity=".25"/>
+<text x="76" y="118" fill="#f3faf6" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="60" letter-spacing="3">YUK!</text>
+<text x="80" y="158" fill="#e1f1eb" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3">TRAVEL / PHOTOGRAPHY / NOTES</text>
+<path d="M80 179 H290" stroke="#c0e4d8" stroke-width="1"/>
+</svg>
