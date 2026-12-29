@@ -19,18 +19,13 @@
 ![Simulink](https://img.shields.io/badge/Simulink-78BFC7?style=flat-square&logoColor=white)
 ![Fortran](https://img.shields.io/badge/Fortran-6DB6A8?style=flat-square&logo=fortran&logoColor=white)
 
-## 📚 読書
+## 📚 勉強記録
 
-読んだ本や、心に残った言葉を少しずつ紹介していきます。
+学んだことや、気になったことを少しずつ記録していきます。
 
-[本の記録を見る →](https://okamktm.github.io/reading/)
+## 📷 写真・旅行の記録
 
-## 📷 写真・旅行
-
-出かけた先の景色や、日々のなかで見つけたものをここに。  
-お気に入りの写真は、これから少しずつ追加する予定です。
-
-[旅の記録を見る →](https://okamktm.github.io/travel/)　｜　[写真を見る →](https://okamktm.github.io/photos/)
+旅先の景色や、日々のなかで見つけたものを、これから少しずつ。
 
 ---
 
