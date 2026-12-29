@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Yuk! — notes on the things I love</title>
+<desc id="desc">A soft mint and blue header with gentle botanical shapes.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#dcefe5"/><stop offset=".56" stop-color="#c8e7df"/><stop offset="1" stop-color="#bfdbe5"/></linearGradient></defs>
+<rect width="1200" height="260" rx="12" fill="url(#bg)"/>
+<circle cx="1084" cy="15" r="150" fill="#fff" opacity=".18"/>
+<circle cx="1000" cy="245" r="120" fill="#85bfb6" opacity=".14"/>
+<g fill="none" stroke="#5c9284" stroke-linecap="round" opacity=".55"><path d="M1030 252c-11-72 4-135 52-204" stroke-width="2"/><path d="M1042 183c-49-5-71-23-79-53 45-3 72 17 79 53zM1056 134c-10-39-3-68 23-90 16 33 6 65-23 90zM1031 224c-35 0-60-12-78-36 37-10 63 3 78 36z" fill="#8cbdab" fill-opacity=".45"/></g>
+<text x="74" y="126" fill="#254b49" font-family="Georgia, serif" font-size="64" letter-spacing="2">Yuk!</text>
+<text x="78" y="170" fill="#426a68" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">NOTES ON THE THINGS I LOVE</text>
+<path d="M78 190h220" stroke="#78a99f" opacity=".65"/>
+</svg>
